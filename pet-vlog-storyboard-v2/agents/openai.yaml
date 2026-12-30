@@ -1,0 +1,4 @@
+interface:
+  display_name: "萌宠实拍分镜 V2"
+  short_description: "为九小州和波波编排自然表演、喜剧节奏和可直接生成的镜头"
+  default_prompt: "请用 $pet-vlog-storyboard-v2 将这段剧情写成自然紧凑的实拍分镜。"
